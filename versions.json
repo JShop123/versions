@@ -1,0 +1,10 @@
+{
+  "JShopBridge": {
+    "version": "1.0.0",
+    "notes": "Initial release."
+  },
+  "JShopHygiene": {
+    "version": "2.0.0",
+    "notes": "Migrated to JShopBridge."
+  }
+}
